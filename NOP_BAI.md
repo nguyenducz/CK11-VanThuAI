@@ -1,4 +1,4 @@
-# Hồ sơ nộp — CK11 · Văn Thư AI · Nhóm …
+# Hồ sơ nộp — CK11 · Văn Thư AI · Nhóm 11
 
 Thành viên: Nguyễn Minh Đức (23110158) · Nguyễn Hữu Huy Hoàng (23110339) · Cao Vũ Khương Duy (23110163)
 

@@ -1,4 +1,4 @@
-# CK11 · Văn Thư AI — Trợ lý soạn thảo và kiểm tra thể thức văn bản hành chính · CSE3051 Dự án cuối kỳ
+# CK11 · Văn Thư AI · Nhóm 11 — Trợ lý soạn thảo và kiểm tra thể thức văn bản hành chính · CSE3051 Dự án cuối kỳ
 
 > Giúp văn thư một trường đại học (mô phỏng) kiểm tra thể thức .docx theo Nghị định 30/2020/NĐ-CP, soạn dự thảo từ mẫu,
 > tra căn cứ có trích dẫn, vào sổ văn bản với số duy nhất và trình duyệt nhiều bước. AI không ký, không duyệt, không phát hành.
