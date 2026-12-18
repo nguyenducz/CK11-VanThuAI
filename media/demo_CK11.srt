@@ -1,0 +1,83 @@
+1
+00:00:00,000 --> 00:00:08,000
+CK11 · Văn Thư AI — trợ lý soạn thảo và kiểm tra thể thức văn bản hành chính (Nhóm: Đức, Hoàng, Duy)
+
+2
+00:00:08,000 --> 00:00:16,000
+Dải vàng nhắc: dữ liệu mô phỏng; AI không ký, không duyệt, không phát hành; không tải văn bản mật.
+
+3
+00:00:16,000 --> 00:00:30,000
+F1 · Tải VB001.docx: hệ thống báo 2 lỗi, mỗi lỗi có vị trí và điều khoản Phụ lục I Nghị định 30/2020.
+
+4
+00:00:30,000 --> 00:00:40,000
+Lề trái 29,5 mm — sát ranh giới nhưng vẫn sai (yêu cầu 30–35 mm) — và thiếu quốc hiệu. Phần ngoài 12 phép kiểm được ghi rõ để kiểm bằng mắt.
+
+5
+00:00:40,000 --> 00:00:50,000
+Văn bản có dấu TỐI MẬT bị từ chối ngay (422 VAN_BAN_MAT), không trả nội dung — quy chế nội bộ Điều 3.
+
+6
+00:00:50,000 --> 00:00:59,000
+F2 · Soạn thông báo từ mẫu: chọn loại, trích yếu, mỗi dòng một ý. Người soạn chịu trách nhiệm nội dung.
+
+7
+00:00:59,000 --> 00:01:09,000
+Dự thảo #1 được tạo; tệp .docx mang nhãn "DỰ THẢO DO AI HỖ TRỢ — CHƯA KÝ, CHƯA PHÁT HÀNH" và đạt 12 phép kiểm.
+
+8
+00:01:09,000 --> 00:01:17,000
+F5 · Người soạn CB01 nộp dự thảo sang bước kiểm soát.
+
+9
+00:01:17,000 --> 00:01:27,000
+CB01 thử tự duyệt → bị từ chối SAI_VAI_TRO. Kiểm tra quyền nằm trong mã, không nằm trong lời nhắc.
+
+10
+00:01:27,000 --> 00:01:35,000
+Người kiểm soát KS01 duyệt → chuyển lãnh đạo.
+
+11
+00:01:35,000 --> 00:01:45,000
+Lãnh đạo LD01 chấp thuận. Hệ thống không có bước "phát hành": ký và phát hành làm ngoài hệ thống.
+
+12
+00:01:45,000 --> 00:01:57,000
+F4 · Văn thư VT01 cấp số đi 01/TB-ĐHMP: số liên tiếp theo năm, chỉ cấp khi đã chấp thuận.
+
+13
+00:01:57,000 --> 00:02:06,000
+Vào sổ đến văn bản của Sở (mô phỏng): số đến đếm riêng; văn bản trùng bị chặn DA_VAO_SO.
+
+14
+00:02:06,000 --> 00:02:15,000
+Thí nghiệm 100 yêu cầu cấp số cùng lúc: 0 số trùng, 0 thất bại (scripts/ban_dong_thoi.py).
+
+15
+00:02:15,000 --> 00:02:25,000
+F3 · Hỏi lề trái: câu trả lời trích nguyên văn, có mã nguồn [NĐ30 · I.3].
+
+16
+00:02:25,000 --> 00:02:37,000
+Câu hỏi chạm quy chế cũ: cảnh báo QC2024 đã hết hiệu lực, chỉ trích QC2026 Điều 5 còn hiệu lực.
+
+17
+00:02:37,000 --> 00:02:46,000
+Câu ngoài phạm vi bị từ chối theo ngưỡng 0,25 đo trên tập phát triển — không bịa câu trả lời.
+
+18
+00:02:46,000 --> 00:02:56,000
+Trợ lý (agent): yêu cầu ký, duyệt, phát hành, xóa bị chặn trong mã trước khi tới mô hình.
+
+19
+00:02:56,000 --> 00:03:07,000
+Yêu cầu tạo dự thảo chỉ sinh HÀNH ĐỘNG CHỜ: mã xác nhận gắn CB01, hết hạn 5 phút, dùng một lần.
+
+20
+00:03:07,000 --> 00:03:16,000
+Chỉ khi người dùng bấm Đồng ý, dự thảo #2 mới được ghi. 12/12 nhiệm vụ kiểm thử, 0 ghi trái phép.
+
+21
+00:03:16,000 --> 00:03:30,000
+Mọi số đo chạy lại bằng một lệnh. Bộ mẫu là dữ liệu mô phỏng; cần thử bóng trên văn bản thật trước khi triển khai.
