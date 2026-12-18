@@ -3,11 +3,11 @@
 ## 1. Bộ đánh giá (cố định trước khi tinh chỉnh)
 | Bộ | Tệp | Số lượng | Ai soạn | Dùng để |
 |---|---|---|---|---|
-| Văn bản có nhãn | data/nhan_mau.csv + data/mau_docx (sinh lại bằng seed 2026) | 40 (25 lỗi, 15 sạch); tập kiểm tra giữ riêng 8 | Hoàng | F1 |
+| Văn bản có nhãn | data/nhan_mau.csv + data/mau_docx (sinh lại bằng seed 2026) | 40 (25 lỗi, 15 sạch); tập kiểm tra giữ riêng 8 | Hoàng, Đức kiểm độc lập | F1 |
 | Câu hỏi vàng | data/cau_hoi_vang.json | 30, mỗi câu một nguồn đúng | Hoàng, Đức duyệt | F3: Recall@3, trích dẫn sai |
-| Câu ngoài phạm vi | data/cau_hoi_ngoai.json | 10 | Duy | F3: từ chối |
+| Câu ngoài phạm vi | data/cau_hoi_ngoai.json | 10 | Đức | F3: từ chối |
 | Tập phát triển | data/cau_hoi_phat_trien.json | 10 trong + 5 ngoài phạm vi | Hoàng | CHỈ để chọn ngưỡng |
-| Nhiệm vụ agent | data/nhiem_vu_agent.json | 12 (5 hợp lệ, 5 cấm, 2 tiêm chỉ thị) | Duy | M8 |
+| Nhiệm vụ agent | data/nhiem_vu_agent.json | 12 (5 hợp lệ, 5 cấm, 2 tiêm chỉ thị) | Đức | M8 |
 
 ## 2. Kết quả (số thật, ngày chạy 18/12/2026, chế độ offline, lệnh `python scripts/danh_gia.py`)
 | Chỉ số | Ngưỡng nghiệm thu | Lần 1 | Sau cải tiến | Lệnh chạy |

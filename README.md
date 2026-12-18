@@ -7,9 +7,9 @@
 ## Thành viên và vai trò
 | Họ tên | Mã SV | Vai trò | Phụ trách chính |
 |---|---|---|---|
-| Nguyễn Minh Đức | 23110158 | Trưởng nhóm (PM) · Kỹ sư backend | app/db.py, so_van_ban.py (F4), trinh_duyet.py (F5), main.py, CI, spec.md |
-| Nguyễn Hữu Huy Hoàng | 23110339 | Kỹ sư AI/dữ liệu | kiem_tra_the_thuc.py (F1), soan_thao.py (F2), rag.py (F3), scripts/sinh_du_lieu_mau.py, danh_gia.py |
-| Cao Vũ Khương Duy | 23110163 | Giao diện & truyền thông · QA & quản trị rủi ro | web/, agent.py (M8), bao_mat.py, nhac_viec.py (M9), ho_so_quan_tri.md, roi.md, video, slide |
+| Nguyễn Minh Đức | 23110158 | Trưởng nhóm (PM) · QA & quản trị rủi ro | spec.md, AGENTS.md, .github/ (CI), app/bao_mat.py, kiểm thử độc lập + ca tiêm chỉ thị, docs/ho_so_quan_tri.md, docs/roi.md, docs/bao_cao_qa.md, docs/cau_hoi_bao_ve.md |
+| Nguyễn Hữu Huy Hoàng | 23110339 | Kỹ sư backend · AI/dữ liệu | app/: db, main, so_van_ban (F4), trinh_duyet (F5), kiem_tra_the_thuc (F1), soan_thao (F2), rag (F3), agent (M8), nhac_viec (M9); data/, scripts/; tài liệu kỹ thuật |
+| Cao Vũ Khương Duy | 23110163 | Kỹ sư giao diện & truyền thông | web/, docs/huong_dan_su_dung.md (ảnh màn hình), video demo, slide bảo vệ (media/) |
 
 ## Chạy trong 5 lệnh
 ```
@@ -51,8 +51,9 @@ Bộ mẫu do chính nhóm sinh và cài lỗi, nên 100% chỉ chứng minh 12 
 
 ## Tài liệu
 docs/SRS.md · spec.md · docs/kien_truc.md · docs/data_card.md · docs/chi_so.md · docs/danh_gia.md ·
-docs/ho_so_quan_tri.md · docs/roi.md · docs/huong_dan_trien_khai.md · docs/huong_dan_su_dung.md · docs/khai_bao_ai.md ·
+docs/ho_so_quan_tri.md · docs/roi.md · docs/huong_dan_trien_khai.md · docs/huong_dan_su_dung.md · docs/khai_bao_ai.md · docs/bao_cao_qa.md ·
 docs/bao_ve.md (dàn ý 10 trang chiếu + kịch bản video) · docs/cau_hoi_bao_ve.md (10 câu hỏi + tệp bằng chứng)
+Hồ sơ nhóm: docs/quan_ly_nhom/ (Ban_cam_ket_CK11.docx, Bien_ban_hop_01–04_CK11.docx, nhật ký đóng góp tuần; phiếu đánh giá chéo nộp riêng)
 
 Video demo dự phòng: `media/demo_CK11.webm` + `media/demo_CK11.srt` (3'30", có phụ đề) · Slide bảo vệ: `media/bao_ve_CK11.pptx` (10 trang) · Hồ sơ nộp, đường dẫn GitHub và thẻ release: `NOP_BAI.md`.
 
