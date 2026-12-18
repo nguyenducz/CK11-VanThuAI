@@ -9,7 +9,7 @@ Thành viên: Nguyễn Minh Đức (23110158) · Nguyễn Hữu Huy Hoàng (2311
 | Video demo dự phòng (3'30", có phụ đề) | `media/demo_CK11.webm` + `media/demo_CK11.srt` (mở bằng Chrome/Edge/VLC) |
 | Bài trình bày (10 trang) + 10 câu hỏi dự kiến | `media/bao_ve_CK11.pptx` · `docs/cau_hoi_bao_ve.md` |
 | Lịch sử commit | `.git/` (thẻ `v1.0`) |
-| Đường dẫn kho GitHub | https://github.com/……/…… (riêng tư, đã mời giảng viên) |
-| Thẻ release | `v1.0` — https://github.com/……/……/releases/tag/v1.0 |
+| Đường dẫn kho GitHub | https://github.com/nguyenducz/CK11-VanThuAI (riêng tư; cần mời giảng viên làm cộng tác viên) |
+| Thẻ release | `v1.0` — https://github.com/nguyenducz/CK11-VanThuAI/releases/tag/v1.0 |
 
 Phiếu đánh giá chéo: mỗi thành viên nộp riêng ở bài tập "Đánh giá chéo".
