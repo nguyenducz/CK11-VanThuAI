@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CK11 · Văn Thư AI</title>
+<link rel="stylesheet" href="style.css?v=1.0.1">
+</head>
+<body>
+<header>
+  <div><b>Văn Thư AI</b> <span class="nho">CK11 · trợ lý soạn thảo và kiểm tra thể thức</span></div>
+  <div>Người dùng <select id="nguoi"></select> <span id="che-do" class="the"></span></div>
+</header>
+<p class="canh-bao">Dữ liệu mô phỏng. AI không ký, không duyệt, không phát hành. Không tải lên văn bản mật.</p>
+<nav>
+  <button data-tab="kiem-tra" class="chon">Kiểm tra thể thức</button>
+  <button data-tab="soan">Soạn dự thảo</button>
+  <button data-tab="duyet">Trình duyệt</button>
+  <button data-tab="so">Sổ văn bản</button>
+  <button data-tab="hoi">Hỏi căn cứ</button>
+  <button data-tab="tro-ly">Trợ lý</button>
+</nav>
+<main>
+<section id="kiem-tra">
+  <h2>Kiểm tra thể thức (.docx, NĐ 30/2020)</h2>
+  <input type="file" id="tep" accept=".docx"> <button id="nut-kiem-tra">Kiểm tra</button>
+  <div id="kq-kiem-tra"></div>
+</section>
+<section id="soan" hidden>
+  <h2>Soạn dự thảo từ mẫu</h2>
+  <label>Loại <select id="loai"><option value="quyet_dinh">Quyết định</option><option value="thong_bao">Thông báo</option>
+    <option value="to_trinh">Tờ trình</option><option value="ke_hoach">Kế hoạch</option></select></label>
+  <label>Trích yếu <input id="trich-yeu" value="Về việc tổ chức tập huấn nghiệp vụ văn thư"></label>
+  <label>Các ý (mỗi dòng một ý) <textarea id="cac-y" rows="4">Tổ chức tập huấn cho cán bộ văn thư các đơn vị.
+Văn phòng chủ trì, phối hợp các đơn vị thực hiện.</textarea></label>
+  <label>Nơi nhận <input id="noi-nhan" value="Các đơn vị trực thuộc"></label>
+  <label>Ngày <input id="ngay" type="date"></label>
+  <button id="nut-soan">Tạo dự thảo</button> <span class="nho">Người soạn chịu trách nhiệm nội dung.</span>
+  <div id="kq-soan"></div>
+</section>
+<section id="duyet" hidden>
+  <h2>Trình duyệt <button id="nut-tai-duyet" class="phu">Tải lại</button></h2>
+  <table><thead><tr><th>#</th><th>Loại</th><th>Trích yếu</th><th>Người soạn</th><th>Trạng thái</th><th>Số</th><th>Thao tác</th></tr></thead>
+  <tbody id="ds-vb"></tbody></table>
+  <div id="tb-duyet"></div>
+</section>
+<section id="so" hidden>
+  <h2>Sổ văn bản đi / đến <button id="nut-tai-so" class="phu">Tải lại</button></h2>
+  <p class="nho">Chỉ văn thư (VT01) ghi sổ. Văn bản đi được cấp số ở tab Trình duyệt khi đã chấp thuận.</p>
+  <div class="hang"><input id="den-co-quan" placeholder="Cơ quan gửi" value="Sở Giáo dục (mô phỏng)">
+    <input id="den-so" placeholder="Số, ký hiệu gốc" value="12/SGD-VP">
+    <input id="den-trich-yeu" placeholder="Trích yếu" value="Về việc báo cáo cuối năm">
+    <button id="nut-den">Vào sổ đến</button></div>
+  <table><thead><tr><th>Năm</th><th>Chiều</th><th>Số</th><th>Trích yếu</th><th>Nơi gửi / VB</th><th>Người ghi</th></tr></thead>
+  <tbody id="ds-so"></tbody></table>
+  <button id="nut-nhac" class="phu">Chạy nhắc việc</button> <span id="kq-nhac" class="nho"></span>
+</section>
+<section id="hoi" hidden>
+  <h2>Hỏi căn cứ (có trích dẫn)</h2>
+  <div class="hang"><input id="cau-hoi" value="Lề trái của văn bản là bao nhiêu mm?"><button id="nut-hoi">Hỏi</button></div>
+  <div id="kq-hoi"></div>
+</section>
+<section id="tro-ly" hidden>
+  <h2>Trợ lý văn thư</h2>
+  <p class="nho">Trợ lý chỉ tra cứu, tạo hoặc nộp dự thảo của chính bạn, và luôn hỏi xác nhận trước khi ghi.</p>
+  <div class="hang"><input id="tin-nhan" value="Tạo dự thảo thông báo về tập huấn nghiệp vụ văn thư"><button id="nut-gui">Gửi</button></div>
+  <div id="kq-tro-ly"></div>
+</section>
+</main>
+<script src="app.js?v=1.0.1"></script>
+</body>
+</html>
