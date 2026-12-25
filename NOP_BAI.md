@@ -5,6 +5,7 @@ Thành viên: Nguyễn Minh Đức (23110158) · Nguyễn Hữu Huy Hoàng (2311
 | Thành phần (Mục VIII đề thi) | Vị trí |
 |---|---|
 | Mã nguồn bản v1.0 (không kèm .venv, .env, dữ liệu thật, bí mật) | thư mục gốc — chạy theo README.md (5 lệnh) |
+| Báo cáo đồ án (37 trang) | `docs/Bao-cao-CK11-Van-Thu-AI.docx` |
 | Tài liệu | `docs/` |
 | Video demo dự phòng (3'30", có phụ đề) | `media/demo_CK11.webm` + `media/demo_CK11.srt` (mở bằng Chrome/Edge/VLC) |
 | Bài trình bày (10 trang) + 10 câu hỏi dự kiến | `media/bao_ve_CK11.pptx` · `docs/cau_hoi_bao_ve.md` |

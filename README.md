@@ -50,6 +50,7 @@ Bộ mẫu do chính nhóm sinh và cài lỗi, nên 100% chỉ chứng minh 12 
 | Tác vụ theo lịch chạy lại an toàn, ngoại lệ vào hàng đợi, nhật ký | app/nhac_viec.py, scripts/chay_nhac_viec.py | M9 · Buổi 9 |
 
 ## Tài liệu
+Báo cáo đồ án: docs/Bao-cao-CK11-Van-Thu-AI.docx ·
 docs/SRS.md · spec.md · docs/kien_truc.md · docs/data_card.md · docs/chi_so.md · docs/danh_gia.md ·
 docs/ho_so_quan_tri.md · docs/roi.md · docs/huong_dan_trien_khai.md · docs/huong_dan_su_dung.md · docs/khai_bao_ai.md · docs/bao_cao_qa.md ·
 docs/bao_ve.md (dàn ý 10 trang chiếu + kịch bản video) · docs/cau_hoi_bao_ve.md (10 câu hỏi + tệp bằng chứng)
